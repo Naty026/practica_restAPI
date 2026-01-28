@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        >
+
+        <!-- Campo para ingresar el número del empleado -->
+        <TextView
+            android:id="@+id/textViewNumeroEmpleado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Número del Empleado:" />
+
+        <EditText
+            android:id="@+id/editTextNumeroEmpleado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número empleado"
+            android:inputType="number" />
+
+        <!-- Campo para ingresar el nombre del empleado -->
+        <TextView
+            android:id="@+id/textViewNombreEmpleado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Empleado:" />
+
+        <EditText
+            android:id="@+id/editTextNombreEmpleado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombre completo"
+            android:maxLength="35"
+            android:inputType="text" />
+
+        <!-- Campo para ingresar el puesto -->
+        <TextView
+            android:id="@+id/textViewPuesto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Puesto:" />
+
+        <EditText
+            android:id="@+id/editTextPuesto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Puesto"
+            android:maxLength="20"
+            android:inputType="text" />
+
+        <!-- Campo para ingresar el número de jefe (si aplica) -->
+        <TextView
+            android:id="@+id/textViewNumJefe"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Número de Jefe (Opcional):" />
+
+        <EditText
+            android:id="@+id/editTextNumJefe"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número de Jefe"
+            android:inputType="number" />
+
+        <!-- Campo para ingresar la fecha de alta -->
+        <TextView
+            android:id="@+id/textViewFechaAlta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fecha de Alta:" />
+
+        <EditText
+            android:id="@+id/editTextFechaAlta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Fecha de Alta (YYYY-MM-DD)"
+            android:inputType="date" />
+
+        <!-- Campo para ingresar el salario -->
+        <TextView
+            android:id="@+id/textViewSalario"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Salario:" />
+
+        <EditText
+            android:id="@+id/editTextSalario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Salario"
+            android:inputType="numberDecimal" />
+
+        <!-- Campo para ingresar la comisión (opcional) -->
+        <TextView
+            android:id="@+id/textViewComision"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Comisión (Opcional):" />
+
+        <EditText
+            android:id="@+id/editTextComision"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Comisión"
+            android:inputType="numberDecimal" />
+
+        <!-- Campo para ingresar el número de departamento (opcional) -->
+        <TextView
+            android:id="@+id/textViewNumDepartamento"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Número de Departamento (Opcional):" />
+
+        <EditText
+            android:id="@+id/editTextNumDepartamento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Número de Departamento"
+            android:inputType="number" />
+
+        <!-- Botón para guardar el empleado -->
+        <Button
+            android:id="@+id/buttonGuardarEmpleado"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Guardar/Actualizar Empleado"
+            android:layout_gravity="center" />
+
+    </LinearLayout>
+</ScrollView>
